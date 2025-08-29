@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EP-IEG - Établissement Scolaire d'Excellence</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="shortcut icon" href="./images/téléchargement.png" type="image/x-icon">
+</head>
+<body>
+
+<header>
+  <div class="container header-container">
+    <div class="logo">
+      <i class="fas fa-graduation-cap"></i> EP-IEG
+    </div>
+    <i class="fas fa-bars menu-toggle" id="menuToggle"></i>
+    <nav id="navMenu">
+      <i class="fas fa-times close-menu" id="closeMenu"></i>
+      <ul>
+        <li><a href="#accueil"><i class="fas fa-home"></i> Accueil</a></li>
+        <li>
+          <a href="#formations"><i class="fas fa-layer-group"></i> Niveaux & Formations ▼</a>
+          <ul>
+            <li><a href="#maternelle">Maternelle</a></li>
+            <li><a href="#primaire">Primaire</a></li>
+            <li><a href="#college">Collège</a></li>
+            <li><a href="#lycee">Lycée</a></li>
+            <li><a href="#formation-pro">Formations Pro</a></li>
+          </ul>
+        </li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#actualites">Actualités</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SLIDER -->
+<div class="slider" id="accueil">
+  <div class="slides" id="slides">
+    <div class="slide">
+      <img src="./images/b.png" alt="Élèves africains">
+      <div class="slide-content">
+        <h1>Bienvenue à EP-IEG</h1>
+        <p>Un établissement d'excellence dédié à la réussite de chaque élève</p>
+        <a href="#apropos" class="btn">Découvrir notre école</a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="https://i.pinimg.com/1200x/d3/fe/ba/d3feba8560c07f6248b5e8f403e112d5.jpg" alt="Salle de classe en Afrique">
+      <div class="slide-content">
+        <h1>Education Innovante</h1>
+        <p>Des méthodes pédagogiques modernes pour préparer les leaders de demain</p>
+        <a href="#formations" class="btn">Nos formations</a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="./images/c.png" alt="Diplômés africains">
+      <div class="slide-content">
+        <h1>Réussite Garantie</h1>
+        <p>98% de réussite aux examens avec un accompagnement personnalisé</p>
+        <a href="#contact" class="btn">Nous contacter</a>
+      </div>
+    </div>
+  </div>
+  <div class="slider-controls" id="slider-controls"></div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="apropos">
+  <div class="container">
+    <h2 class="section-title">À propos d'EP-IEG</h2>
+    <p class="section-subtitle">Découvrez notre établissement, notre histoire et notre mission éducative</p>
+    
+    <div class="about-content">
+      <div class="about-image">
+        <img src="./images/d.png" alt="Bâtiment de l'école">
+      </div>
+      <div class="about-text">
+        <h2>Une institution d'excellence depuis 1985</h2>
+        <p>Fondé en 1985, l'établissement scolaire EP-IEG s'est toujours engagé à offrir une éducation de qualité qui forme des individus équilibrés, responsables et ouverts sur le monde.</p>
+        <p>Notre mission est de cultiver le potentiel de chaque élève à travers un programme académique rigoureux, des activités parascolaires enrichissantes et un environnement bienveillant qui encourage l'exploration et la croissance personnelle.</p>
+        <p>Notre corps enseignant qualifié et dévoué travaille sans relâche pour inspirer nos élèves à atteindre l'excellence académique et à devenir des citoyens engagés.</p>
+        
+        <div class="stats">
+          <div class="stat-item">
+            <div class="stat-number" id="students-count">0</div>
+            <div class="stat-label">Élèves</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="teachers-count">0</div>
+            <div class="stat-label">Enseignants</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="success-rate">0%</div>
+            <div class="stat-label">Réussite</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEVELS SECTION -->
+<section class="levels" id="formations">
+  <div class="container">
+    <h2 class="section-title">Nos Formations</h2>
+    <p class="section-subtitle">Découvrez les différents niveaux d'enseignement proposés à EP-IEG</p>
+    
+    <div class="levels-tabs">
+      <div class="level-tab active" data-target="maternelle">Maternelle</div>
+      <div class="level-tab" data-target="primaire">Primaire</div>
+      <div class="level-tab" data-target="college">Collège</div>
+      <div class="level-tab" data-target="lycee">Lycée</div>
+      <div class="level-tab" data-target="formation-pro">Formation Pro</div>
+    </div>
+    
+    <div class="levels-content">
+      <!-- Maternelle -->
+      <div class="level-panel active" id="maternelle-panel">
+        <div class="cards">
+          <div class="card">
+            <img src="./images/e.png" alt="Activités ludiques">
+            <h3>Apprentissage ludique</h3>
+            <p>Activités éducatives adaptées aux jeunes enfants pour développer la créativité et la sociabilité.</p>
+          </div>
+          <div class="card">
+            <img src="./images/f.png" alt="Eveil artistique">
+            <h3>Éveil artistique</h3>
+            <p>Découverte des arts et développement de l'expression personnelle à travers diverses activités créatives.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/46/5c/a8/465ca8b91066142decd74d22a38bddc4.jpg" alt="Langues">
+            <h3>Initiation aux langues</h3>
+            <p>Approche immersive et amusante pour familiariser les enfants avec les langues étrangères dès le plus jeune âge.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Primaire -->
+      <div class="level-panel" id="primaire-panel">
+        <div class="cards">
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/1a/b5/a9/1ab5a9a8a7a6379f3edcf0d9d0702587.jpg" alt="Fondamentaux">
+            <h3>Acquisition des fondamentaux</h3>
+            <p>Enseignement solide de la lecture, de l'écriture et du calcul pour poser les bases de la réussite scolaire.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/fe/cf/bb/fecfbbfdf407165864b0999df9e1da5c.jpg" alt="Sciences">
+            <h3>Découverte scientifique</h3>
+            <p>Initiation aux sciences à travers des expériences ludiques et des projets stimulants.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/ab/1c/c1/ab1cc1dda4d3be079fa3ff0ed88453b1.jpg" alt="Sports">
+            <h3>Activités sportives</h3>
+            <p>Développement physique et apprentissage du travail d'équipe grâce à diverses disciplines sportives.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Collège -->
+      <div class="level-panel" id="college-panel">
+        <div class="cards">
+          <div class="card">
+            <img src="https://prod.cdn-medias.jeuneafrique.com/cdn-cgi/image/q=auto,f=auto,metadata=none,width=1256,height=628,fit=cover/https://prod.cdn-medias.jeuneafrique.com/medias/2022/12/22/jad20221222-tribune-afrique-education-1256x628-1671798669.jpg" alt="Enseignement général">
+            <h3>Enseignement général</h3>
+            <p>Programme complet couvrant les matières fondamentales avec un suivi personnalisé pour chaque élève.</p>
+          </div>
+          <div class="card">
+            <img src="https://h24info.ma/wp-content/uploads/2025/04/Enseignement-du-fr.jpg" alt="Langues vivantes">
+            <h3>Langues vivantes</h3>
+            <p>Apprentissage de deux langues étrangères avec possibilité de sections européennes et internationales.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/d2/f8/a9/d2f8a9b4a5ec0e31329da95aaf00de7f.jpg" alt="Numérique">
+            <h3>Culture numérique</h3>
+            <p>Initiation au codage, aux outils numériques et à la citoyenneté à l'ère du digital.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/51/ff/3d/51ff3d529380ea62b8edfd205f381d89.jpg" alt="Orientation">
+            <h3>Parcours d'orientation</h3>
+            <p>Accompagnement personnalisé pour aider les élèves à construire leur projet d'études.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Lycée -->
+      <div class="level-panel" id="lycee-panel">
+        <div class="cards">
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/e4/a3/4a/e4a34ac8212d85b3c340c9c384610e5a.jpg" alt="Filière générale">
+            <h3>Filière générale</h3>
+            <p>Préparation aux baccalauréats généraux avec spécialités variées et accompagnement vers le supérieur.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/ba/98/28/ba9828f1dedbac62fde7444b2aab978a.jpg" alt="Filière technologique">
+            <h3>Filière technologique</h3>
+            <p>Baccalauréats technologiques STI2D, STMG et ST2S avec plateformes techniques de pointe.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/94/49/8d/94498debdbd95fc2b56cecb92660656b.jpg" alt="Préparation examens">
+            <h3>Préparation aux examens</h3>
+            <p>Stages intensifs, bac blancs et accompagnement personnalisé pour maximiser les chances de réussite.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/ea/88/37/ea8837da8c1107875467a942d833d506.jpg" alt="Orientation supérieure">
+            <h3>Orientation post-bac</h3>
+            <p>Ateliers, forums métiers et accompagnement personnalisé pour les choix d'orientation dans le supérieur.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Formation Professionnelle -->
+      <div class="level-panel" id="formation-pro-panel">
+        <div class="cards">
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/69/2d/29/692d29e4c5b85e179489a10a87f49610.jpg" alt="CAP">
+            <h3>CAP</h3>
+            <p>Formations professionnelles en 2 ans dans divers secteurs avec stages en entreprise et ateliers pratiques.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/69/4e/ee/694eee8f125fcac051d2eee2efcf290f.jpg" alt="Bac Professionnel">
+            <h3>Bac Professionnel</h3>
+            <p>Formations en 3 ans permettant une insertion professionnelle ou une poursuite d'études dans le supérieur.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/58/a5/9b/58a59b775027f509d90e8f995099d468.jpg" alt="Alternance">
+            <h3>Formation en alternance</h3>
+            <p>Formations en contrat d'apprentissage ou de professionnalisation pour allier théorie et pratique.</p>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/28/1f/f6/281ff6852474c7455702a143440060fc.jpg" alt="Partenariats">
+            <h3>Partenariats entreprises</h3>
+            <p>Réseau de plus de 200 entreprises partenaires pour des stages et des débouchés professionnels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS SECTION -->
+<section class="news" id="actualites">
+  <div class="container">
+    <h2 class="section-title">Actualités</h2>
+    <p class="section-subtitle">Restez informé des derniers événements et nouvelles de l'établissement</p>
+    
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-image">
+          <img src="https://i.pinimg.com/1200x/d6/ac/92/d6ac923010e1554f6cd6097533b6c0b6.jpg" alt="Événement">
+        </div>
+        <div class="news-content">
+          <span class="news-date"><i class="far fa-calendar-alt"></i> 12 Mai 2025</span>
+          <h3 class="news-title">Journée Portes Ouvertes 2025</h3>
+          <p class="news-excerpt">Venez découvrir notre établissement et nos formations lors de notre journée portes ouvertes le 25 mai prochain.</p>
+          <a href="#" class="news-link">Lire la suite <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      
+      <div class="news-card">
+        <div class="news-image">
+          <img src="https://i.pinimg.com/1200x/b1/2d/08/b12d08933c0ad67567278314b5df8b9a.jpg" alt="Projet scientifique">
+        </div>
+        <div class="news-content">
+          <span class="news-date"><i class="far fa-calendar-alt"></i> 5 Avril 2025</span>
+          <h3 class="news-title">Nos élèves primés au concours scientifique</h3>
+          <p class="news-excerpt">Félicitations à nos élèves qui ont remporté le premier prix du concours régional de sciences.</p>
+          <a href="#" class="news-link">Lire la suite <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      
+      <div class="news-card">
+        <div class="news-image">
+          <img src="https://i.pinimg.com/1200x/37/11/2c/37112c8e7a6b2c14ce8640db91f3d397.jpg" alt="Échange international">
+        </div>
+        <div class="news-content">
+          <span class="news-date"><i class="far fa-calendar-alt"></i> 20 Mars 2025</span>
+          <h3 class="news-title">Nouveau partenariat international</h3>
+          <p class="news-excerpt">Signature d'un accord avec un établissement allemand pour des échanges culturels et linguistiques.</p>
+          <a href="#" class="news-link">Lire la suite <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#" class="btn">Voir toutes les actualités</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">Témoignages</h2>
+    <p class="section-subtitle">Ce que disent les parents et les élèves de notre établissement</p>
+    
+    <div class="testimonials-container">
+      <div class="testimonial active">
+        <p class="testimonial-text">EP-IEG a offert à mon enfant un environnement d'apprentissage exceptionnel. Les enseignants sont dévoués et les méthodes pédagogiques modernes ont vraiment fait la différence dans sa progression.</p>
+        <div class="testimonial-author">
+          <div class="author-image">
+            <img src="https://i.pinimg.com/736x/a1/28/85/a12885b934f3737889a76bf863788ad0.jpg" alt="Parent">
+          </div>
+          <div class="author-info">
+            <h4>Sophie Martin</h4>
+            <p>Mère d'élève en CM2</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial">
+        <p class="testimonial-text">Grâce à l'accompagnement personnalisé et aux nombreuses activités proposées, j'ai pu développer ma confiance en moi et obtenir mon bac avec mention. Une expérience scolaire inoubliable !</p>
+        <div class="testimonial-author">
+          <div class="author-image">
+            <img src="https://i.pinimg.com/1200x/83/7d/62/837d6233f85cae3ae51b84fafafaed56.jpg" alt="Ancien élève">
+          </div>
+          <div class="author-info">
+            <h4>Thomas Dubois</h4>
+            <p>Ancien élève, promotion 2023</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial">
+        <p class="testimonial-text">En tant qu'enseignant à EP-IEG depuis 10 ans, je peux témoigner de l'excellence de l'environnement éducatif. Les petites classes nous permettent de vraiment nous investir dans la réussite de chaque élève.</p>
+        <div class="testimonial-author">
+          <div class="author-image">
+            <img src="https://i.pinimg.com/736x/6d/87/27/6d8727e0b9f8be1aeb2657583fdd1377.jpg" alt="Enseignant">
+          </div>
+          <div class="author-info">
+            <h4>M. Leroy</h4>
+            <p>Professeur de mathématiques</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="testimonial-controls">
+      <div class="testimonial-dot active" data-index="0"></div>
+      <div class="testimonial-dot" data-index="1"></div>
+      <div class="testimonial-dot" data-index="2"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Contactez-nous</h2>
+    <p class="section-subtitle">Nous sommes à votre disposition pour répondre à toutes vos questions</p>
+    
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Adresse</h4>
+            <p>6°12'15.5"N 1°14'53., Boulevard du Haho (3 HDN), Lomé</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Téléphone</h4>
+            <p>+228 90 00 00 02</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Email</h4>
+            <p>contact@ep-ieg.fr</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="contact-details">
+            <h4>Horaires</h4>
+            <p>Lun-Ven: 8h00-16h00<br>Sam: 9h00-12h00</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" class="form-control" placeholder="Votre nom" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" class="form-control" placeholder="Votre email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" class="form-control" placeholder="Sujet de votre message" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" class="form-control" placeholder="Votre message..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Envoyer le message</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.4490986415067!2d1.2455613736476467!3d6.204337326792758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023e2e32ab70113%3A0x96b22684c15b22c3!2sAmerican%20International%20School%20of%20Lom%C3%A9!5e0!3m2!1sen!2stg!4v1756474068243!5m2!1sen!2stg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>EP-IEG</h3>
+        <p>Établissement scolaire d'excellence depuis 1985, formant les leaders de demain à travers une éducation innovante et bienveillante.</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Liens rapides</h3>
+        <ul class="footer-links">
+          <li><a href="#accueil"><i class="fas fa-arrow-right"></i> Accueil</a></li>
+          <li><a href="#apropos"><i class="fas fa-arrow-right"></i> À propos</a></li>
+          <li><a href="#formations"><i class="fas fa-arrow-right"></i> Formations</a></li>
+          <li><a href="#actualites"><i class="fas fa-arrow-right"></i> Actualités</a></li>
+          <li><a href="#contact"><i class="fas fa-arrow-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Niveaux</h3>
+        <ul class="footer-links">
+          <li><a href="#maternelle"><i class="fas fa-arrow-right"></i> Maternelle</a></li>
+          <li><a href="#primaire"><i class="fas fa-arrow-right"></i> Primaire</a></li>
+          <li><a href="#college"><i class="fas fa-arrow-right"></i> Collège</a></li>
+          <li><a href="#lycee"><i class="fas fa-arrow-right"></i> Lycée</a></li>
+          <li><a href="#formation-pro"><i class="fas fa-arrow-right"></i> Formation Pro</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p>Abonnez-vous à notre newsletter pour recevoir les dernières actualités de l'établissement.</p>
+        <form class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Votre adresse email" required>
+          <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 EP-IEG. Tous droits réservés. | <a href="#" style="color: rgba(255,255,255,0.7);">Mentions légales</a> | <a href="#" style="color: rgba(255,255,255,0.7);">Politique de confidentialité</a></p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top" id="backToTop">
+  <i class="fas fa-arrow-up"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
